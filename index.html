@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>2027 정시 상담 정리</title>
+<meta property="og:title" content="2027 정시 상담 정리">
+<meta property="og:description" content="가·나·다군 추천 조합, 확률, 진학사 보는 법, 일정, 용어 풀이, 상담 대본">
+<meta name="theme-color" content="#257de0">
+<style>
+:root{
+  color-scheme:light;
+  --bg:#f5f6f8; --surface:#ffffff; --surface-2:#f0f2f5; --line:#e3e6ea;
+  --text:#191919; --text-2:#5c5f66; --text-3:#8a8d93;
+  --accent:#257de0; --accent-soft:#e8f1fc; --accent-ink:#1757ac;
+  --good:#0a7d1c; --good-soft:#e6f5e9; --bad:#c62f30; --bad-soft:#fdeaea;
+  --warn-soft:#fff6e0; --warn-ink:#7a5200;
+  --track:#e6e9ee;
+  --radius:16px;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    color-scheme:dark;
+    --bg:#111214; --surface:#1b1c1f; --surface-2:#24262a; --line:#2f3237;
+    --text:#efefef; --text-2:#a9acb2; --text-3:#7d8087;
+    --accent:#338ced; --accent-soft:#1a2a40; --accent-ink:#8fc0f5;
+    --good:#3ccf55; --good-soft:#14301a; --bad:#f07273; --bad-soft:#3a1a1b;
+    --warn-soft:#3a2e10; --warn-ink:#f2c45c;
+    --track:#2c2f34;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Malgun Gothic",sans-serif;
+  font-size:16px;line-height:1.65;word-break:keep-all;overflow-wrap:anywhere}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px calc(48px + env(safe-area-inset-bottom))}
+header.hero{padding:28px 0 8px}
+.eyebrow{font-size:13px;font-weight:600;color:var(--accent-ink);letter-spacing:.02em}
+h1{font-size:26px;line-height:1.3;margin:6px 0 10px}
+.lede{color:var(--text-2);margin:0 0 14px;font-size:15px}
+.caveat{display:flex;gap:10px;background:var(--warn-soft);color:var(--warn-ink);border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.55}
+.caveat b{color:inherit}
+nav.toc{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);
+  margin:14px -16px 0;padding:10px 16px;border-bottom:1px solid var(--line)}
+nav.toc ul{display:flex;gap:8px;overflow-x:auto;list-style:none;margin:0;padding:0;scrollbar-width:none}
+nav.toc ul::-webkit-scrollbar{display:none}
+nav.toc a{display:block;white-space:nowrap;padding:7px 12px;border-radius:999px;background:var(--surface);
+  border:1px solid var(--line);color:var(--text);text-decoration:none;font-size:14px}
+section{scroll-margin-top:64px;margin-top:28px}
+h2{font-size:20px;margin:0 0 4px}
+.sub{color:var(--text-2);font-size:14px;margin:0 0 14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+.stack{display:grid;gap:12px}
+@media (min-width:640px){.cols3{grid-template-columns:repeat(3,1fr)} h1{font-size:30px}}
+/* 군 카드 */
+.gun{position:relative;display:flex;flex-direction:column;gap:8px}
+.gun .tag{align-self:flex-start;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink)}
+.gun h3{margin:0;font-size:15px;color:var(--text-2);font-weight:600}
+.gun .pick{font-size:20px;font-weight:800;line-height:1.35}
+.gun .alt{font-size:14px;color:var(--text-2);margin:0;padding-left:18px}
+.gun .alt li{margin:2px 0}
+.pill{display:inline-block;font-size:12px;font-weight:700;border-radius:6px;padding:1px 7px;margin-right:4px;vertical-align:1px}
+.pill.up{background:var(--bad-soft);color:var(--bad)}
+.pill.safe{background:var(--good-soft);color:var(--good)}
+.pill.mid{background:var(--surface-2);color:var(--text-2)}
+/* 확률 차트 */
+.chart{display:grid;gap:18px;position:relative}
+.bar-row .lab{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:6px}
+.bar-row .lab b{font-size:15px}
+.bar-row .val{font-variant-numeric:tabular-nums;font-weight:700;font-size:15px}
+.track{position:relative;height:14px;border-radius:7px;background:var(--track);cursor:pointer;touch-action:manipulation}
+.track::before,.track::after{content:"";position:absolute;top:-3px;bottom:-3px;width:1px;background:var(--line)}
+.track::before{left:50%}
+.range{position:absolute;top:0;bottom:0;border-radius:4px;background:var(--accent);min-width:8px}
+.dot{position:absolute;top:50%;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 2px var(--surface)}
+.axis{display:flex;justify-content:space-between;font-size:12px;color:var(--text-3);margin-top:-8px;font-variant-numeric:tabular-nums}
+.tip{position:absolute;z-index:3;pointer-events:none;background:var(--text);color:var(--surface);font-size:13px;line-height:1.45;
+  padding:8px 10px;border-radius:8px;max-width:260px;opacity:0;transition:opacity .12s}
+.tip.on{opacity:1}
+.foot{font-size:13px;color:var(--text-3);margin:12px 0 0}
+details.tbl{margin-top:12px;font-size:14px}
+details.tbl summary{cursor:pointer;color:var(--accent-ink)}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--text-2);font-weight:600;font-size:13px}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+/* 흐름도 */
+.flow{display:grid;gap:0}
+.step{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border-radius:12px;background:var(--surface-2)}
+.step .n{flex:none;width:26px;height:26px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;font-size:14px;display:grid;place-items:center;margin-top:1px}
+.arrow{text-align:center;color:var(--text-3);font-size:18px;line-height:1;padding:4px 0}
+.step.goal{background:var(--good-soft)}
+.step.goal .n{background:var(--good)}
+.rule{display:grid;gap:10px;margin-top:14px}
+@media (min-width:640px){.rule{grid-template-columns:1fr 1fr}}
+.rule .r{border-radius:12px;padding:12px 14px;border:1px solid var(--line);background:var(--surface)}
+.rule .r .s{font-weight:800;font-size:14px;display:inline-flex;gap:6px;align-items:center;padding:2px 8px;border-radius:6px}
+.s.good{background:var(--good-soft);color:var(--good)} .s.bad{background:var(--bad-soft);color:var(--bad)}
+.rule .r p{margin:8px 0 0;font-size:15px}
+/* 판도 */
+ol.reasons{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+ol.reasons li{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+ol.reasons .h{font-weight:800;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+ol.reasons p{margin:6px 0 0;color:var(--text-2);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:7px 12px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-weight:700;font-size:14px}
+.chip.no{background:var(--bad-soft);color:var(--bad)}
+.chip small{font-weight:500;opacity:.85}
+/* 타임라인 */
+ul.tl{list-style:none;margin:0;padding:0 0 0 18px;border-left:2px solid var(--line)}
+ul.tl li{position:relative;padding:0 0 18px 14px}
+ul.tl li::before{content:"";position:absolute;left:-26px;top:5px;width:12px;height:12px;border-radius:50%;background:var(--surface);border:3px solid var(--accent)}
+ul.tl li.key::before{background:var(--accent)}
+ul.tl .d{font-weight:800;font-variant-numeric:tabular-nums}
+ul.tl .w{display:block;color:var(--text-2);font-size:15px}
+ul.tl .src{font-size:12px;color:var(--text-3)}
+/* 용어 */
+dl.glossary{margin:0;display:grid;gap:8px}
+dl.glossary div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+dl.glossary dt{font-weight:800}
+dl.glossary dd{margin:2px 0 0;color:var(--text-2);font-size:15px}
+.fix{font-size:13px;color:var(--text-3)}
+.fix s{opacity:.8}
+/* 체크리스트 */
+ul.check{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+ul.check li{display:flex;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:15px}
+ul.check li::before{content:"☐";color:var(--accent);font-weight:800}
+/* 대본 */
+details.part{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
+details.part>summary{list-style:none;cursor:pointer;padding:14px 16px;font-weight:800;display:flex;justify-content:space-between;align-items:center;gap:10px}
+details.part>summary::-webkit-details-marker{display:none}
+details.part>summary::after{content:"＋";color:var(--text-3);font-weight:400}
+details.part[open]>summary::after{content:"－"}
+.cnt{margin-left:auto;font-size:12px;font-weight:600;color:var(--text-3)}
+.chat{padding:4px 12px 16px;display:flex;flex-direction:column;gap:6px}
+.msg{max-width:88%;display:flex;flex-direction:column}
+.msg p{margin:0;padding:9px 13px;border-radius:16px;font-size:15px;line-height:1.6}
+.msg .who{font-size:12px;color:var(--text-3);margin:8px 4px 3px}
+.msg.c{align-self:flex-start}
+.msg.c p{background:var(--surface-2);border-top-left-radius:6px}
+.msg.f{align-self:flex-end;align-items:flex-end}
+.msg.f p{background:var(--accent);color:#fff;border-top-right-radius:6px}
+.note{align-self:center;text-align:center;font-size:13px;color:var(--text-3);background:var(--surface-2);border-radius:10px;padding:8px 12px;margin:8px 0}
+.toolbar{display:flex;gap:8px;margin-bottom:10px}
+.toolbar button{font:inherit;font-size:14px;padding:7px 12px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--text);cursor:pointer}
+footer{margin-top:36px;font-size:13px;color:var(--text-3);line-height:1.7}
+footer a,.foot a,.src a{color:var(--accent-ink)}
+@media print{nav.toc{display:none} details.part{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <div class="eyebrow">2027학년도 정시 · 상담 정리</div>
+  <h1>나군 한양대 경영으로 버티고,<br>가군 고려대를 노리는 전략</h1>
+  <p class="lede">47분 분량 상담 녹음을 받아쓰고 읽기 쉽게 정리했어요. 추천 조합, 확률, 진학사 보는 법, 일정, 용어 풀이, 상담 대본 순서예요.</p>
+  <div class="caveat"><span>⚠️</span><span>여기 있는 판단과 숫자는 <b>컨설턴트 개인 의견</b>이에요. 확률이나 643·648점 같은 숫자도 컨설턴트가 <b>"저희 뇌피셜"</b>이라고 직접 말했어요. 최종 결정 전에 각 대학 모집요강을 꼭 확인하세요.</span></div>
+</header>
+
+<nav class="toc" aria-label="목차"><ul>
+  <li><a href="#plan">추천 조합</a></li>
+  <li><a href="#prob">확률</a></li>
+  <li><a href="#key">핵심 원리</a></li>
+  <li><a href="#why">올해 판도</a></li>
+  <li><a href="#ku">고대 학과</a></li>
+  <li><a href="#when">일정</a></li>
+  <li><a href="#terms">용어</a></li>
+  <li><a href="#check">확인할 것</a></li>
+  <li><a href="#script">대본</a></li>
+</ul></nav>
+
+<section id="plan">
+  <h2>추천 원서 조합</h2>
+  <p class="sub">상담 마지막에 컨설턴트가 정리한 내용이에요.</p>
+  <div class="stack cols3">
+    <div class="card gun">
+      <span class="tag">가군</span>
+      <h3>고려대 · 상향</h3>
+      <div class="pick">고대 미디어학부 등<br>"중간 인기과"</div>
+      <ul class="alt"><li>학과는 진학사 흐름을 보고 끝까지 고르기</li><li>후보: 미디어·식품자원경제·정외·사회·행정·통계·심리</li></ul>
+    </div>
+    <div class="card gun">
+      <span class="tag">나군</span>
+      <h3>방어 카드 · 안정</h3>
+      <div class="pick">한양대 경영</div>
+      <ul class="alt"><li>대안: 서강대 사회과학부·인문학부(추합 예상)</li><li>서강대 경영은 애매함</li></ul>
+    </div>
+    <div class="card gun">
+      <span class="tag">다군</span>
+      <h3>성향에 따라 선택</h3>
+      <div class="pick" style="font-size:17px">서강대 자유전공<br><span style="font-weight:600;font-size:15px;color:var(--text-2)">(AI기반 등 3개 중 진학사 컷 최고)</span></div>
+      <ul class="alt"><li><span class="pill up">상향</span>성대 글로벌경제</li><li><span class="pill safe">안정</span>중앙대 경영</li></ul>
+    </div>
+  </div>
+  <p class="foot">❌ <b>쓰지 말라고 한 곳:</b> 성균관대 경영·사회과학계열(가군·나군), 성대 글로벌경영(다군). 성대를 꼭 쓴다면 인문계열만.</p>
+</section>
+
+<section id="prob">
+  <h2>합격 가능성 <span style="font-weight:500;color:var(--text-2);font-size:15px">· 컨설턴트 추정</span></h2>
+  <p class="sub">막대를 누르면 설명이 나와요. 근거 데이터는 제시되지 않았어요.</p>
+  <div class="card">
+    <div class="chart" id="chart">
+      <div class="bar-row"><div class="lab"><b>한양대 경영 <span class="pill mid">나군</span></b><span class="val">60–70%</span></div>
+        <div class="track" data-tip="한양대 경영 60–70%: 연고대와 모집 시기가 맞아 추합이 많이 돌 것이라는 판단. &quot;사후적으로 된다고 본다&quot;고 함."><div class="range" style="left:60%;width:10%"></div></div></div>
+      <div class="bar-row"><div class="lab"><b>서강대 경영 <span class="pill mid">나군</span></b><span class="val">약 50%</span></div>
+        <div class="track" data-tip="서강대 경영 약 50%: &quot;한양대 경영이 70%면 서강대 50%&quot;라는 비교 발언. 서강대도 추합이 줄 수밖에 없다고 함."><div class="dot" style="left:50%"></div></div></div>
+      <div class="bar-row"><div class="lab"><b>성균관대 경영</b><span class="val">0–5%</span></div>
+        <div class="track" data-tip="성대 경영 0–5%: 모집군 변경과 미적분 가산 때문에 문과에 불리하다는 판단. &quot;답이 없다&quot;고 함."><div class="range" style="left:0;width:5%"></div></div></div>
+      <div class="axis" aria-hidden="true"><span>0%</span><span>50%</span><span>100%</span></div>
+      <div class="tip" id="tip" role="status"></div>
+    </div>
+    <details class="tbl"><summary>표로 보기</summary>
+      <table><thead><tr><th>학교·학과</th><th>추정</th><th>근거로 든 말</th></tr></thead><tbody>
+        <tr><td>한양대 경영</td><td class="num">60–70%</td><td>연고대 추합을 받아 줄 곳</td></tr>
+        <tr><td>서강대 경영</td><td class="num">약 50%</td><td>서강대도 추합 감소</td></tr>
+        <tr><td>성균관대 경영</td><td class="num">0–5%</td><td>모집군 변경·미적분 가산</td></tr>
+        <tr><td>연세대</td><td class="num">—</td><td>"쉽지 않다" → 고대 권장</td></tr>
+      </tbody></table>
+    </details>
+  </div>
+</section>
+
+<section id="key">
+  <h2>핵심 원리: 고대 경영 컷을 매일 확인</h2>
+  <p class="sub">이 전략이 왜 통한다고 봤는지, 순서대로 보면 이래요.</p>
+  <div class="card">
+    <div class="flow">
+      <div class="step"><span class="n">1</span><span>시험이 쉬워 <b>1점 안에 사람이 몰려 있음</b></span></div>
+      <div class="arrow">↓</div>
+      <div class="step"><span class="n">2</span><span>모의지원자가 많은 <b>고대 경영의 진학사 컷이 후하게(낮게) 보임</b></span></div>
+      <div class="arrow">↓</div>
+      <div class="step"><span class="n">3</span><span>"경영도 되네" 하고 다들 경영으로 감 → <b>바로 아래 인기과(미디어·정외 등)가 비어 있음</b></span></div>
+      <div class="arrow">↓</div>
+      <div class="step goal"><span class="n">✓</span><span>그 과들에서 <b>펑크(실제 컷이 크게 낮게 나오는 것)</b> 기회</span></div>
+    </div>
+    <div class="rule">
+      <div class="r"><span class="s good">▲ 호재</span><p>고대 경영 컷이 <b>지금처럼 유지</b>됨<br>내가 쓸 과의 컷이 <b>올라감</b>(남들이 덜 씀)</p></div>
+      <div class="r"><span class="s bad">▼ 악재</span><p>고대 경영 컷이 <b>올라감</b><br>→ 정외·미디어가 정상 입결로 돌아옴</p></div>
+    </div>
+    <p class="foot">칸수(진학사 합격 가능성 칸)는 비교하지 말라고 했어요. 대신 <b>유효정원</b>과, 같은 과 지원자가 서울대 등으로 빠질지를 보라고 했고, 최소 <b>1월 2일까지</b>는 지켜보라고 했어요.</p>
+  </div>
+</section>
+
+<section id="why">
+  <h2>컨설턴트가 본 올해 판도</h2>
+  <p class="sub">괄호 안 확인 결과는 Claude가 언론 보도로 찾아본 거예요.</p>
+  <ol class="reasons">
+    <li><div class="h"><span class="pill mid">1</span>경영 쏠림 → 아래 인기과 기회</div><p>수능이 쉬워 점수가 촘촘해요. 그래서 경영 컷이 후하게 잡히고, 그 아래 학과가 펑크 날 수 있다는 판단이에요.</p></li>
+    <li><div class="h"><span class="pill up">악재</span>연고대 문과 추합 감소</div><p>이과생이 서울대 문과에 교차지원하면서 연고대 이과를 깔고 갑니다. 그만큼 연고대 문과 자리가 덜 빠져요.</p></li>
+    <li><div class="h"><span class="pill up">성대 배제</span>성균관대가 모집군을 바꾸고 미적분 가산을 줌</div><p>"나군 성대를 안정으로 깔고 연고대를 지르는" 패턴이 깨졌다고 봤어요. 미적분 3% 가산 때문에 문과는 성대 경영에서 밀린다고 했어요.<br><span class="fix">(확인: 2027학년도에 글로벌경제학과가 다군으로 옮겼고, 사회과학계열·경영·글로벌경제·글로벌경영에 미적분 최대 3% 가산이 있다는 보도가 있음. <a href="https://biz.heraldcorp.com/article/10978375">헤럴드경제</a>)</span></p></li>
+    <li><div class="h"><span class="pill safe">기회</span>한양대 상경계로 추합이 몰림</div><p>연고대와 시기가 맞는 곳이 한양대 상경계라 추합이 많이 돌고, 펑크 가능성도 있다고 했어요. 한양대 환산식이 잘 본 과목을 더 쳐줘서 이 학생에게 유리하다고도 했어요.</p></li>
+  </ol>
+</section>
+
+<section id="ku">
+  <h2>가군 고려대: 후보 학과</h2>
+  <p class="sub">경영 바로 아래의 "인기는 있지만 경영만큼은 아닌" 과들이에요.</p>
+  <div class="card">
+    <div class="chips">
+      <span class="chip">미디어학부</span><span class="chip">식품자원경제 <small>(경제학사 학위)</small></span><span class="chip">정치외교</span><span class="chip">사회 <small>(컷이 오르면 오히려 좋음)</small></span><span class="chip">행정</span><span class="chip">통계</span><span class="chip">심리</span>
+    </div>
+    <p style="margin:16px 0 8px;font-weight:800">피하라고 한 곳</p>
+    <div class="chips">
+      <span class="chip no">한문·한국사·중문 등 "하방" 과</span><span class="chip no">인문·영문 같은 막판에 차는 과</span>
+    </div>
+    <p class="foot">하방 과는 "고대만 가면 된다"는 학생들이 몰려서 막판에 먼저 차고, 마지막 날 컷대로 나온다고 했어요. 지금 칸이 잘 나오는 과(예: 사회)가 오히려 더 위험하다고도 했어요.</p>
+  </div>
+</section>
+
+<section id="when">
+  <h2>일정</h2>
+  <p class="sub">정확한 마감일·마감 시각은 꼭 모집요강으로 다시 확인하세요.</p>
+  <div class="card">
+    <ul class="tl">
+      <li><span class="d">~ 1월 2일</span><span class="w">진학사로 고대 경영 컷과 후보 학과 흐름을 매일 확인</span><span class="src">컨설턴트 조언</span></li>
+      <li><span class="d">1월 4일(월) ~ 7일(목)</span><span class="w">전국 정시 원서 접수 기간. 대학마다 이 안에서 3일 이상을 골라 받음</span><span class="src"><a href="https://www.kcue.or.kr/_upload/news/2026/08/25/application_3d656b169c8465daa33716f5bfa548f1.pdf">대교협 시행계획</a></span></li>
+      <li class="key"><span class="d">1월 5일 저녁 ~ 6일 오전</span><span class="w">파이널콜: 컨설턴트가 카톡으로 최종 학과를 안내</span><span class="src">컨설턴트 발언</span></li>
+      <li class="key"><span class="d">1월 6일 오전</span><span class="w">원서 접수 권장 시점. 한양대까지 같이 접수</span><span class="src">컨설턴트 발언</span></li>
+      <li><span class="d">1월 6일</span><span class="w">고려대(서울, 1/4–6)·연세대 마감으로 보도됨</span><span class="src"><a href="https://www.ajunews.com/view/20261222103711504">아주경제</a> · <a href="https://refininfo.com/jeongsi-application-period/">비공식 블로그</a></span></li>
+      <li><span class="d">1월 7일</span><span class="w">한양대 마감(1/4–7 접수)으로 보도됨</span><span class="src"><a href="https://www.etnews.com/20261214000188">전자신문</a></span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="terms">
+  <h2>용어 풀이</h2>
+  <p class="sub">상담에 나온 입시 용어예요. 회색 글씨는 녹음 자동 인식에서 잘못 들린 표기를 바로잡은 거예요.</p>
+  <dl class="glossary">
+    <div><dt>가·나·다군</dt><dd>정시 모집 시기별 묶음. 군마다 한 곳씩, 최대 3곳에 지원해요.</dd></div>
+    <div><dt>서성한 <span class="fix"><s>서성안</s></span></dt><dd>서강대·성균관대·한양대를 묶어 부르는 말.</dd></div>
+    <div><dt>연고대</dt><dd>연세대·고려대.</dd></div>
+    <div><dt>인문 <span class="fix"><s>입문</s></span> · 사과(대) <span class="fix"><s>사가</s></span></dt><dd>인문계열 · 사회과학계열. "성사가"는 성균관대 사회과학계열이에요.</dd></div>
+    <div><dt>자전</dt><dd>자유전공학부. 서강대는 AI기반·SCIENCE기반·인문학기반 자유전공학부를 정시 다군에서 뽑아요.</dd></div>
+    <div><dt>글경제 / 글경영 <span class="fix"><s>글재 / 글경</s></span></dt><dd>성균관대 글로벌경제학과 / 글로벌경영학과.</dd></div>
+    <div><dt>진학사 · 칸수 <span class="fix"><s>환수</s></span></dt><dd>진학사 모의지원 서비스. 합격 가능성을 칸 개수로 보여줘요. 칸이 많을수록 가능성이 높다는 뜻이에요.</dd></div>
+    <div><dt>모의지원(자)</dt><dd>실제 원서 전에 진학사 등에 점수를 넣고 가상으로 지원한 사람. 모의지원 표본이 많은 과는 컷이 후하게 보이기도 해요.</dd></div>
+    <div><dt>컷 · 입결</dt><dd>커트라인(합격선) · 입시 결과(실제 합격자 성적).</dd></div>
+    <div><dt>최초합 / 추합 <span class="fix"><s>추억</s></span></dt><dd>처음 발표 때 합격 / 다른 합격자가 등록을 포기해서 생긴 자리로 추가 합격. "전화 추합"은 마지막 단계에서 전화로 도는 추합이에요.</dd></div>
+    <div><dt>펑크 / 폭발</dt><dd>실제 컷이 예상보다 크게 낮게 나옴(지원자가 적어서) / 반대로 크게 높게 나옴.</dd></div>
+    <div><dt>스나이핑 <span class="fix"><s>사이핑</s></span></dt><dd>펑크 날 것 같은 과를 노려서 지원하는 것.</dd></div>
+    <div><dt>상향 · 적정 · 안정 · 소신</dt><dd>내 점수보다 높은 곳 · 맞는 곳 · 여유 있게 붙을 곳. 소신은 상향에 가깝게 소신껏 쓰는 원서예요.</dd></div>
+    <div><dt>하방 (과)</dt><dd>그 대학 안에서 컷이 가장 낮은 쪽 학과. "하방을 잡는다"는 어떻게든 그 학교에 붙으려고 낮은 과를 쓴다는 뜻이에요.</dd></div>
+    <div><dt>깔다</dt><dd>한 군에 안정 원서를 넣어 두는 것. 예: "나군에 한양대 경영을 깔고 가군을 지른다."</dd></div>
+    <div><dt>잔류</dt><dd>합격하고 그 대학에 실제로 등록해 남는 것. 잔류가 적은 과일수록 추합이 많이 돌아요.</dd></div>
+    <div><dt>유효정원</dt><dd>모집인원에서 다른 대학으로 빠질 사람을 고려해 실제로 경쟁하는 자리 수.</dd></div>
+    <div><dt>반영비 · 환산점수 <span class="fix"><s>시계</s></span></dt><dd>국어·수학·탐구·영어를 몇 %씩 반영하는지 · 그 비율로 계산한 대학별 점수. "한양대식/고대식"이라고도 해요.</dd></div>
+    <div><dt>교차지원</dt><dd>이과 과목(미적분·과탐)을 본 학생이 문과 학과에 지원하는 것.</dd></div>
+    <div><dt>미적분 가산</dt><dd>수학 선택과목이 미적분인 학생에게 점수를 더 주는 것. 성대는 경영 등에 최대 3%를 준다는 보도가 있어요.</dd></div>
+    <div><dt>교과우수전형 (고대 정시)</dt><dd>고려대 정시에는 내신이 반영되는 교과우수전형이 따로 있어요. 컨설턴트가 내신을 물어본 이유예요. 일반전형 1,030명, 교과우수 595명이라는 보도가 있어요(<a href="https://www.ajunews.com/view/20261222103711504" style="color:var(--accent-ink)">아주경제</a>).</dd></div>
+    <div><dt>체급</dt><dd>속어. 성적 수준, 특히 국어·수학 실력.</dd></div>
+    <div><dt>파이널콜</dt><dd>이 컨설팅의 마지막 확정 연락(카톡). 공식 입시 용어는 아니에요.</dd></div>
+  </dl>
+  <p class="foot">용어 풀이는 일반적으로 쓰는 뜻을 정리한 거예요(비공식). 대학 이름·모집군·가산점은 위에 링크한 보도와 대교협 자료로 확인했어요.</p>
+</section>
+
+<section id="check">
+  <h2>원서 쓰기 전 확인할 것</h2>
+  <ul class="check">
+    <li>각 대학 2027 정시 모집요강에서 마감일·마감 시각·접수 완료 기준(예: 한양대는 전형료 결제 후 수험번호가 나와야 완료)</li>
+    <li>내신 수치: 상담 중 "3점대 초반"이라고 답했는데, 컨설턴트는 "3점 중반" 기준으로 계산했어요</li>
+    <li>성대 글로벌경제 반영비: 상담에선 "국어 45·수학 35"라고 했지만 확인하지 못함</li>
+    <li>성대 인문과학계열이 나군인지 (컨설턴트: "나군에 있을 거다")</li>
+    <li>확률 60–70%, 643·648점은 근거가 없는 추정이라는 점</li>
+  </ul>
+</section>
+
+<section id="script">
+  <h2>상담 대본</h2>
+  <p class="sub">녹음을 자동으로 받아쓴 뒤 말버릇과 잘못 들린 단어를 다듬었어요. 누가 말했는지는 내용으로 추정한 거라, 엄마·아빠·학생은 "가족"으로 묶었어요.</p>
+  <div class="toolbar"><button type="button" id="openAll">모두 펼치기</button><button type="button" id="closeAll">모두 접기</button></div>
+<details class="part" open><summary>1. 성적·희망 확인<span class="cnt">12</span></summary><div class="chat"><div class="msg c"><span class="who">컨설턴트</span><p>성적 먼저 확인해 볼까요? 오시기 전에 어떻게 지원할지 생각해 보셨어요?</p></div><div class="msg f"><span class="who">학생</span><p>가군에 고려대 사회학과를 쓰려고 하고 있어요. (나머지 군은 녹음이 불명확)</p></div><div class="msg c"><span class="who">컨설턴트</span><p>고대 사회학과로 정한 이유가 있나요? 진학사 칸수 보고 정하신 거예요?</p></div><div class="msg f"><span class="who">가족</span><p>네, 그동안 가능성 있는 데가 거기밖에 없어서요.</p></div><div class="msg c"><span class="who">컨설턴트</span><p>그건 바뀔 거예요. 학생 성적을 보면 서성한 중 하나는 잡고 가는 게 괜찮아요. 서성한을 안정으로 잡는다면 한양대·서강대·성대 중 어디를 가장 선호하세요?</p></div><div class="msg f"><span class="who">가족</span><p>성대요.</p></div><div class="msg c"><span class="who">컨설턴트</span><p>성대 경영은 지금 택도 없고, 인문 정도 봐야 할 것 같아요. 그것보다는 서강대가 낫죠?</p></div><div class="msg f"><span class="who">가족</span><p>네. 둘 중엔 서강대가 낫겠네요.</p></div><div class="msg c"><span class="who">컨설턴트</span><p>한양대는 선호 안 하시고요? 사후적으로 보면 한양대 경영학과 가능성이 한결 높아 보여서 말씀드리는 거예요. 같은 서성한이면 경영학과를 제일 선호하시죠?</p></div><div class="msg f"><span class="who">가족</span><p>네.</p></div><div class="msg c"><span class="who">컨설턴트</span><p>고대를 쓴다면 내신은 괜찮으세요?</p></div><div class="msg f"><span class="who">가족</span><p>3점대 초반이요.</p></div></div></details>
+<details class="part"><summary>2. 올해 입시 판도<span class="cnt">6</span></summary><div class="chat"><div class="msg c"><span class="who">컨설턴트</span><p>고대가 안 되더라도 한 장 써보고 싶으시면 써볼 만해요. 올해 특징을 말씀드리면요.</p></div><div class="msg c"><p>① 시험이 쉬워서 1점 사이에 사람이 굉장히 많이 몰려 있어요. 모의지원자도 경영 쪽에 많이 몰리다 보니 진학사에서 경영학과 커트라인이 후하게 잡혀요. 그러면 애들은 경영에서 굳이 내려올 이유가 없고, 경영으로 몰리면서 그 아래 학과들이 펑크 날 여지가 생깁니다.</p></div><div class="msg c"><p>② 올해 연고대 문과 추합이 많이 줄 거예요. 서울대 문과에 원래 이과였던 애들이 많이 지원할 거고, 이 애들은 연고대 이과를 깔고 서울대로 가요. 그래서 연고대 문과 추합이 줄어요. 문과한테는 악재죠.</p></div><div class="msg c"><p>③ 호재는 성균관대가 모집 시기(군)를 바꿔버린 거예요. 원래는 성대 경영을 안정으로 쓰면서 연고대를 쓰는 애들이 많았는데 그게 막혔어요. 미적분 3% 가산까지 있어서, 미적분 백분위 94 정도 나온 친구들이 가산을 받으면 웬만한 문과는 이겨요. 그래서 성대 경영은 문과에게 굉장히 힘든 곳이 됐어요. 어제 성대 인문 표본을 체크해 봤는데 말도 안 되게 쓰고 있더라고요. 성대 인문·경영은 추합이 확 줄 거예요.</p></div><div class="msg c"><p>④ 반대로 추합이 많이 날 곳은 한양대예요. 연고대와 시기가 맞아떨어지는 게 한양대 상경계열이거든요. 한양대 경영·파이낸스경영 같은 학과는 추합이 많이 돌고, 잘하면 펑크까지 날 수 있어요. 서강대는 항상 나오던 자기 입결대로 나올 거고요.</p></div><div class="msg c"><p>그래서 올해는 성대는 웬만하면 배제하고 서강대나 한양대 정도로 생각하세요. 성대를 꼭 가고 싶으면 인문밖에 쓸 데가 없어요. 경영학과 기준으로는 한양대 경영 가능성을 더 높게 봐요.</p></div></div></details>
+<details class="part"><summary>3. 나군: 한양대 경영 vs 서강대<span class="cnt">15</span></summary><div class="chat"><div class="msg f"><span class="who">가족</span><p>선생님, 가능성이 70~80% 정도 될까요? 안정권인가요?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>한양대 경영은 60% 이상, 70%까지는 된다고 봐요. 확률로 말하면 한양대 경영이 70%면 서강대 50%, 성대 경영 5%. 성대는 사실상 0%예요. 그만큼 답이 없어요. 경영학과를 가고 싶으면 한양대랑 서강대만 보면 돼요.</p></div><div class="msg f"><span class="who">가족</span><p>서강대 50%도 위험하긴 한 거네요.</p></div><div class="msg c"><span class="who">컨설턴트</span><p>서강대도 추합이 줄 수밖에 없어요. 경영학과만 보는 거라면 한양대 경영이 맞다고 봐요. 올해는 자료가 다 나와서 저는 생각이 정리가 됐어요.</p></div><div class="msg f"><span class="who">가족</span><p>경영학과가 아니면요?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>그러면 서강대 써도 돼요. 아니면 성균관대 인문과학계열(나군)이요. 그건 문제없이 될 텐데 점수가 남을 거예요. 한양대 경영이 점수 안 남기고 딱 맞춰 가는 거예요.</p></div><div class="msg f"><span class="who">가족</span><p>그럼 나군은 좀 안정이에요?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>엄청 밀리는 성적은 아니에요. 연고대 추합이 돌면 그걸 받는 곳이 지금은 한양대 경영이에요. 가군에 원하시는 연고대를 쓰고, 나군은 한양대 경영으로 방어하는 거죠.</p></div><div class="msg c"><p>작년에는 성대 경영이 1등부터 40등까지 다 빠져나가는 그림이었는데, 올해는 연고대와 시기가 안 맞아 완전히 막혔어요. 성대 추합이 한 바퀴 돌기 힘들 거고, 그 몫을 한양대가 받는 거예요. 경영을 안정적으로 확보하고 연고대를 질러보고 싶다면 한양대가 맞다고 봐요.</p></div><div class="msg f"><span class="who">가족</span><p>서강대를 꼭 쓰고 싶다면 무슨 과가 좋을까요?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>서강대는 복수전공이 자유로워서 인문학부 쓰면 문제없을 거예요. 사회과학부도 문제없을 거고요.</p></div><div class="msg f"><span class="who">가족</span><p>최초합이라는 말씀이세요?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>추합으로는 될 거예요. 서강대는 한 바퀴씩 도는 학교라서요. 한양대 경영도 사실 추합일 거예요. 제가 말하는 추합은 아슬아슬하게가 아니라 자연스럽게 되는 추합이에요. 원래 한양대·서강대 경영 최초합인 애들은 연고대 경영 되는 애들이라 크게 의미 안 두셔도 돼요.</p></div><div class="msg f"><span class="who">가족</span><p>인문 쪽에서 서강대랑 한양대는 어디가 더 좋아요?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>문과에서는 지금까지 서강대 이미지가 좀 더 좋긴 한데, 학교가 작고 졸업생이 많지 않아서 거의 비슷하다고 봐요. 경영학과 가서 로스쿨보다 취업 쪽을 생각하시는 거죠? 그러면 한양대도 괜찮아요. 서강대를 쓴다면 경영은 좀 애매하고, 과를 낮춰서 사회과학 정도면 돼요. 성대만 배제하면 됩니다.</p></div></div></details>
+<details class="part"><summary>4. 가군: 고려대 어느 과?<span class="cnt">20</span></summary><div class="chat"><div class="msg c"><span class="who">컨설턴트</span><p>연대와 고대 중에서는 고대를 쓰는 게 맞아요. 고대 경영·연대 경영은 애들 선호도에 비해 과별 점수 차이가 안 난다는 공통점이 있어요. 이럴 때는 경영 바로 아래, 미디어나 정치외교처럼 인기는 좋지만 경영만큼은 아닌 학과가 오히려 펑크 나기 좋아요.</p></div><div class="msg c"><p>둘은 항상 시소처럼 움직여요. 경영에서 밀려난 애들이 거기를 쓰거든요. 지금 상황에선 오히려 한국사학과 같은 데를 쓰면 밀려서 떨어질 확률이 더 높아요.</p></div><div class="msg f"><span class="who">가족</span><p>고대 사회학과는 가능성이 어때요?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>지금 지원자가 없어서 칸수가 잘 나오는 건데, 또 내려갈 거예요. 사회학과도 인기과라 비어 있으면 금방 차요. 지금 칸수 비교는 의미가 없고, 최소한 1월 2일까지는 봐야 해요.</p></div><div class="msg f"><span class="who">가족</span><p>미디어랑 어디라고 하셨죠?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>미디어, 정치외교, 식품자원경제, 심리요. 인기과인데 이런 데가 오히려 나을 수 있어요. 사회도 여기 속하는데, 사회만 칸이 잘 나온다는 건 결국 애들이 그쪽으로 옮겨 갈 거라는 뜻이에요.</p></div><div class="msg f"><span class="who">가족</span><p>1월 2일까지 뭘 봐야 하나요?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>칸수는 의미 없어요. 유효정원을 계산해 보고, 그 안에 내가 들면서 이 과를 쓰는 애들이 서울대처럼 빠질 만한 학교를 얼마나 많이 쓰는지가 중요해요.</p></div><div class="msg f"><span class="who">가족</span><p>사회학과 넣으면 가능성이 많이 낮아요?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>지금 사회학과 넣으면 떨어져요. 다들 보는 지표라 다 거기 쓰니까요. 막판까지 가봐야 알겠지만, 애들 동향을 보면 정치외교 같은 데가 낫다고 봐요. 지금은 칸이 잘 나오는 데가 더 위험해요.</p></div><div class="msg f"><span class="who">가족</span><p>사회학과보다 미디어나 정외가요? 그래도 사실 안 되는 거죠?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>아니요, 지금은 할 만해요. 애들이 안 써서 칸이 안 나오는 거니까요. 모의지원자가 없을수록 칸이 작게 나와요.</p></div><div class="msg f"><span class="who">가족</span><p>등급이 안 좋은데 가능성이 있다는 건…</p></div><div class="msg c"><span class="who">컨설턴트</span><p>지르는 거니까 결국 펑크를 노리는 거예요. 지금 고대 경영 커트라인이랑 미디어 커트라인이 별 차이가 없어요. 말이 안 되는 거고, 그만큼 경영이 후하게 잡혀 있다는 거예요. 경영이 후할수록 학생한테 기회가 생겨요.</p></div><div class="msg f"><span class="who">가족</span><p>차이가 별로 없는데 기회라고 하셔서 헷갈렸어요.</p></div><div class="msg c"><span class="who">컨설턴트</span><p>애들이 경영학과를 많이 써주니까 기회가 생기는 거예요. 고대 체급이 안 되는 상황에서 쓰는 건데, 애들이 고대 경영에 몰릴수록 학생한테 기회예요. 이렇게 진학사를 이용하시면 칸수만 보는 것보다 훨씬 효과적이에요.</p></div><div class="msg c"><p>작년 입결표를 보면 경영 위에 국제·통계·사회 같은 과가 있어요. 경영에서 밀려 내려간 애들이 거기 있었기 때문이에요. 올해 경영이 올라가면 걔네가 같이 내려오겠죠. 서로 자리가 바뀐다고 보시면 돼요.</p></div><div class="msg f"><span class="who">가족</span><p>고대 중에서도 더 낮은 과들이 있잖아요. 가능성을 높이려면 어느 과가…</p></div><div class="msg c"><span class="who">컨설턴트</span><p>그건 끝까지 가봐야 하고, 후보군만 정해두는 거예요. 미래를 볼 수는 없고 애들 심리에 따라 움직이니까요. 확실한 건 한문·한국사 같은 하방 과는 마지막 날 컷 정도로 입결이 나올 확률이 높다는 거예요.</p></div><div class="msg c"><p>밸류가 있는 과일수록 변수가 커지고, 학생은 그 변수로 들어가야 해요. 고대를 안정으로 잡고 싶은 642점대 애들, 로스쿨처럼 과보다 학교가 중요한 애들은 하방을 확실히 잡는 거고요. 학생은 그런 불확실성에 걸어야 승산이 있어요.</p></div></div></details>
+<details class="part"><summary>5. 다군과 원서 강도<span class="cnt">18</span></summary><div class="chat"><div class="msg f"><span class="who">가족</span><p>다군은 어떻게 해요?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>나군을 한양대 경영(또는 성대 인문)으로 고정한다면 다군은 질러볼 수 있어요. 성대 글로벌경영은 쓰지 말고 글로벌경제를 쓰세요. 글로벌경영 쓰는 애들 원서를 보면 대부분 가군 성대 사과, 나군 성대 경영, 다군 글로벌경영이라 다 남아버려요.</p></div><div class="msg c"><p>글로벌경제는 반영비가 국어 45·수학 35라 국어·수학 체급이 좋아야 하는데, 그런 애들은 가·나군 어딘가, 특히 연고대에 걸려서 빠져요. 그래서 남는 사람이 훨씬 적어요. 상향으로 쓰기엔 글로벌경제가 맞아요.</p></div><div class="msg f"><span class="who">가족</span><p>글로벌경제가 상향이면 다군 안정은요?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>중앙대까지 가야죠. 중앙대 경영학과요.</p></div><div class="msg f"><span class="who">가족</span><p>글로벌경제가 엄청 높지 않아요?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>그래서 써야 해요. 높은 애들이 써서 높은 건데, 그 애들은 글로벌경제에 안 가요. 국어 백분위 99 나오는 애들은 탐구 하나 망쳐도 연고대 갈 수 있어서 알아서 빠집니다.</p></div><div class="msg f"><span class="who">가족</span><p>나군 한양대 경영을 안정으로 보고, 가군이나 다군에서 더 지를 수 있다는 거죠?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>네. 사실 약하게 쓰는 원서는 아니에요. 제가 나름 세게, 공격적으로 말씀드리는 거예요. 보통 문과 친구들은 이렇게 세게 안 쓰는데, 저는 사후적으로 한양대 경영은 된다고 보니까요. 한양대 환산식은 잘 본 과목은 더 올려주고 못 본 과목은 덜 깎는 구조라 학생 성적에 유리하게 나와요.</p></div><div class="msg f"><span class="who">가족</span><p>나군은 서강대보다 한양대가 낫다는 말씀이죠?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>네. 한양대는 연고대로 빠져나갈 애들이 많이 보이는데 서강대 경영은 그렇게 많지 않아서, 확률적으로 한양대가 높아요.</p></div><div class="msg f"><span class="who">가족</span><p>조금 덜 공격적으로 하려면요?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>다군을 중앙대 경영으로 쓰는 거죠. 가군을 낮추는 건 아니에요. 최선이 나군에 있으니 가군을 낮출 필요는 없어요. 성대 사과대 같은 데는 6칸도 떨어질 수 있는 상황이에요.</p></div><div class="msg f"><span class="who">가족</span><p>다군을 좀 더 높이면 좋겠는데요.</p></div><div class="msg c"><span class="who">컨설턴트</span><p>솔직히 글로벌경제 말고는 잘 안 보여요. 그나마 쓴다면 서강대 자유전공이요. AI기반·SCIENCE기반·인문학기반 자유전공학부 3개가 있는데, 셋 다 들어가서 원하는 과 가는 데 문제없어요.</p></div><div class="msg c"><p>진학사 마지막 업데이트 때 합격 컷이 가장 높아 보이는 걸 쓰세요. 오히려 그쪽을 애들이 덜 써요. 3개 중에서 고르는 거라 애들이 마지막 날 칸 잘 나오는 쪽으로 몰릴 수밖에 없거든요. 컷이 높다는 건 잘하는 애들이 썼다는 건데, 그 애들은 서강대에 가려고 쓰는 게 아니라 그냥 써보는 거예요.</p></div><div class="msg f"><span class="who">가족</span><p>서강대보다 글로벌경제가 더 높아요?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>높다기보다 반영비가 국어·수학 45·35라 국어·수학 체급 좋은 친구를 선호하는 거예요. 다군에 중앙대까지 쓰기 싫다면 서강대 자유전공 정도가 낫다고 봐요.</p></div></div></details>
+<details class="part"><summary>6. 고대 경영 컷이 핵심<span class="cnt">11</span></summary><div class="chat"><div class="msg f"><span class="who">가족</span><p>가군이 좀 애매하네요.</p></div><div class="msg c"><span class="who">컨설턴트</span><p>가군은 애매할 수밖에 없어요. 지금은 과를 정할 수가 없어요. 미디어학부 같은 데가 높아 보이는데, 그래서 오히려 펑크가 나는 거예요. 지금 정치외교랑 고대 경영 컷이 차이가 안 나요. 말이 안 되는 상황이에요.</p></div><div class="msg f"><span class="who">가족</span><p>말이 안 된다는 게 뭐야?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>고대 경영학과가 너무 후하게 잡혀 있다는 거예요.</p></div><div class="msg f"><span class="who">가족</span><p>더 올라갈 거라는 거예요?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>올라가면 손해예요. 지금처럼 잡혀 있는 게 이득이에요. 이대로 쭉 가주면 학생한테 엄청난 기회예요. 애들이 고대 경영에서 안 내려올 테니까요.</p></div><div class="msg c"><p>그래서 저는 스나이핑을 원하시는 분들한테 항상 과를 말씀드리기보다 고대 경영 컷을 매일 주시하라고 해요. 여기가 유지되면 다른 과 펑크는 거의 확실하니까, 경영학과 컷 안 올라가게 기도하시라고요. 올라가면 정외나 미디어가 정상 입결로 돌아오고, 그때는 아무도 안 쓸 하위 과를 예측해야 하니 어려워져요.</p></div><div class="msg f"><span class="who">가족</span><p>지금 하향 지원해서 그런 거예요?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>아니요. 모의지원자가 많을수록 커트라인이 후하게 잡히는 건데, 올해는 시험이 쉬워 1점 사이에 애들이 많아요. 예를 들어 컷이 643에 잡혀 있으면 644, 645인 애들이 경영 되겠지 하고 써버리고, 미디어는 &quot;고대 경영 되는데 왜 미디어를 써&quot; 하고 안 쓰는 거죠. 애들이 자기 점수를 후하게 평가하고 있는 거예요. 성적이 낮은데 고대 경영이 5칸이면 서울대는 절대 안 쓰죠.</p></div><div class="msg f"><span class="who">가족</span><p>연대는 가능성이 없는 거죠?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>쉽지 않아요. 고대가 지금 더 낮고, 학생 성적이 고대에서 유리한 것도 맞아요. 내신이 1점대였으면 연대도 같이 말씀드렸을 텐데, 3점 중반이면 연대보다는 고대가 맞다고 봐요.</p></div></div></details>
+<details class="part"><summary>7. 원서 접수 시점과 추가 질문<span class="cnt">13</span></summary><div class="chat"><div class="msg f"><span class="who">가족</span><p>원서는 며칠에 넣는 게 좋아요?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>1월 6일 오전에 넣으시면 좋겠어요. 한양대는 7일, 연고대는 6일 마감이라 6일에 한양대까지 같이 넣는 게 맞을 것 같아요. 한양대 경영은 연고대 펑크가 커질수록 확률이 올라가서 문제없을 거라고 봐요. 여러 시뮬레이션을 해봐도 한양대 경영 커트라인은 내려올 수밖에 없어요.</p></div><div class="msg f"><span class="who">가족</span><p>고대 인문학부나 영문학과 같은 데는 정외과랑 비교하면 어때요?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>그런 데는 막판으로 갈수록 먼저 채워지는 곳이에요. 한국사·중문도 그렇고요. 고대는 무조건 가고 싶은데 경영 같은 높은 과는 부담스러운 문과 친구들이 많이 써서 먼저 차요. 그럴수록 중간 과를 쓰는 게 유리해요.</p></div><div class="msg c"><p>지금 성적은 간단히 말해 고대를 안정적으로 가기 쉽지 않은 성적이에요. 고대 어딘가를 무조건 깔 수 있는 기준이 643 정도인데, 고대 경영 커트라인이 648밖에 안 된다? 그게 말이 안 되는 거죠.</p></div><div class="msg f"><span class="who">가족</span><p>고대 말고 상향으로 쓰고 싶으면요?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>고대를 낮추면 서성한인데, 경영학과보다 나은 데가 없잖아요. 그래서 안 되더라도 고대를 써야 한다고 말씀드린 거예요. 성대 사과로 낮춰도 낮춘 게 아니에요. 6칸도 떨어질 수 있을 만큼 위험하고, 성대 사과 쓰는 애들은 대부분 나군 성대 경영을 같이 쓰는데 경영이 막히면 같이 막혀요.</p></div><div class="msg f"><span class="who">가족</span><p>성균관대, 한양대 둘 다요?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>한양대는 괜찮아요. 성균관대가 그래요.</p></div><div class="msg f"><span class="who">가족</span><p>648, 643 같은 숫자는 지금까지 지원한 애들 성향을 보고 하신 거예요?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>아니요, 그냥 저희 뇌피셜이에요. 경영학과 648은 진학사 컷이 그렇게 나온 거고, 643이면 고대 어딘가 무조건 된다는 건 저희 생각이에요.</p></div><div class="msg f"><span class="who">가족</span><p>한양대 경영학과는 된다는 전제에서 다른 걸 지르자는 거네요. 최소한 한양대 경영학과다.</p></div><div class="msg c"><span class="who">컨설턴트</span><p>네.</p></div></div></details>
+<details class="part"><summary>8. 최종 정리<span class="cnt">25</span></summary><div class="chat"><div class="msg f"><span class="who">가족</span><p>(학생에게) 경영학과 가고 싶어? 경영학과도 좋지.</p></div><div class="msg f"><p>선생님은 문과면 경영학과가 제일 좋다고 보세요?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>그렇긴 하죠.</p></div><div class="msg f"><span class="who">가족</span><p>서강대는요?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>인문이나 사회과학 가면 괜찮아요. 일단 가군엔 고대를 넣고, 나군엔 서강대랑 한양대 두 가지로 넣어드릴게요.</p></div><div class="msg f"><span class="who">가족</span><p>서강대 사회과학으로 넣어도 추합으로 될 것 같은데요.</p></div><div class="msg c"><span class="who">컨설턴트</span><p>그것까지는 괜찮을 것 같아요. 서강대는 항상 자기 입결대로 나와요. 경영은 항상 좀 빡셌고, 사회과학이나 인문은 괜찮아요. 그게 안정이에요. 추합도 전화 추합까지 안 가고 홈페이지 발표 정도에서 끝날 거예요.</p></div><div class="msg f"><span class="who">가족</span><p>성균관대 사회과학 같은 데도 가능할까요?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>아예 쓰지 마세요. 거기보다 고대가 나아요. 고대 써보고 아깝게 떨어지면 몰라도, 성대 사과 썼다가 칸수 잘 나왔는데 그냥 떨어지면 기분 정말 나쁠 거예요. 가군은 웬만하면 고대를 쓰세요.</p></div><div class="msg f"><span class="who">가족</span><p>다군도 성균관대는 안 좋아요?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>결국 스나이핑이라서, 확률은 서강대가 나을 거예요. 서강대 자전은 진짜 가려고 쓰는 애들이 적어요.</p></div><div class="msg f"><span class="who">가족</span><p>자유전공 3개는 문과도 쓸 수 있나요?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>이과·문과 둘 다 쓸 수 있고, 진학해서 어느 과를 가든 자유라 문제없어요. 셋 중 진학사 커트라인이 제일 높은 걸 보세요. 아마 AI가 제일 높을 거예요. 오히려 그게 유리해요.</p></div><div class="msg f"><span class="who">가족</span><p>서울교대는 안 가나요?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>교대 인기가 많이 떨어지긴 했죠. 서울교대는 나군인데, 한양대 경영과 비교하면 100명 중 99명은 한양대 경영을 가요.</p></div><div class="msg c"><p>정리하면 이렇습니다. 가군은 고대 미디어학부 정도(+앞서 말한 후보 학과), 나군은 서강대 사회과학부나 인문 또는 한양대 경영, 다군은 서강대 AI(자유전공) 정도. 인쇄해 드릴게요. 반영비랑 모집인원도 있으니 같이 체크해 보세요.</p></div><div class="msg f"><span class="who">가족</span><p>고대 고를 때 많이 뽑는 학과가 있나요?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>경영 말고는 엄청 많이 뽑는 학과는 몇 개 없어요. 그보다는 고대 경영 커트라인 영향을 많이 받는 학과일수록 학생한테 호재예요.</p></div><div class="msg f"><span class="who">가족</span><p>후보 학과를 적어 둘게요.</p></div><div class="msg c"><span class="who">컨설턴트</span><p>미디어학부, 식품자원경제학과(경제학사가 나오는 인기 학과예요. 옛날 식품영양 같은 데 아니에요), 정치외교, 사회학과(사회 컷이 오히려 올라가면 더 괜찮아지는 거예요), 행정, 통계, 심리까지요.</p></div><div class="msg f"><span class="who">가족</span><p>컷이 올라가면 지원하라는 말씀이죠?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>네. 파이널콜 때 한 번 더 정리해 드릴게요. 핵심은 고대 경영 컷이 지금처럼 후하게 유지되면 호재, 올라가면 악재. 내가 쓰려는 과의 컷은 올라가면 호재예요.</p></div><div class="msg f"><span class="who">가족</span><p>파이널콜이 뭐예요?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>오늘 세팅해 둔 걸 바탕으로 학과를 확정하는 과정이에요. 제가 이렇게 쓰시는 게 좋겠다고 알려드리고, 납득되면 그렇게 쓰시고, 원하시는 게 다르면 그렇게 쓰셔도 돼요. 틀을 다 잡아놔서 웬만하면 카톡으로 갈 거예요. 5일 저녁이나 6일 오전쯤이요.</p></div><div class="msg c"><p>나군은 크게 안 바뀔 거예요. 한양대 경영은 웬만하면 될 거고, 서강대 쓰고 싶으면 사회과학 괜찮고. 결국 가군 학과가 핵심이에요.</p></div></div></details>
+<details class="part"><summary>9. 마지막 질문<span class="cnt">12</span></summary><div class="chat"><div class="msg f"><span class="who">가족</span><p>고대 경영학과 컷이 결국 제자리 찾아가지 않을까요?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>그렇지 않아요. 입결이 높아서 그런 게 아니라, 모의지원자가 많이 들어오면 진학사 프로그램상 컷이 후하게 잡힐 수밖에 없어요. 시험이 쉬워 자기 점수가 높으니까 애들이 다 고대 경영을 만만하게 보고 있는 거예요. 이 상황이 지속되면 호재예요. 저는 오히려 고대 경영 모의지원이 더 몰렸으면 좋겠어요.</p></div><div class="msg f"><span class="who">가족</span><p>고대만 그래요? 다른 학교는요?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>거의 비슷해요. 연대도 지금 그래요.</p></div><p class="note">(컨설턴트가 자료를 인쇄하는 동안 가족끼리 대화. 추합까지 안 간다는 말이 확실한지 불안하다는 내용이며, 일부는 알아듣기 어려움)</p><div class="msg c"><span class="who">컨설턴트</span><p>자료 두 부 인쇄했습니다. 궁금한 게 생기시면 명함에 있는 번호로 카톡 주세요.</p></div><div class="msg f"><span class="who">가족</span><p>마지막으로 하나만요. 우리 애처럼 애매한 애들이 많을 텐데, 선생님이 이렇게 말씀해 주시면 또 거기 몰리지 않을까요?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>제가 모두를 상담하는 건 아니고요. 한양대 경영이 5칸 정도 나오는 친구들은 이걸 깔 생각을 못 하죠. 올해는 성균관대라는 발판이 하나 깨진 느낌이라 그게 많이 영향을 줄 거예요.</p></div><div class="msg c"><p>원래는 나군 성대 경영을 깔고 연고대를 적정·소신으로 쓰는 애들이 100명 넘게 있었는데, 올해는 그게 안 될 거예요. 그래서 지금 가군에 성대 사회과학계열 쪽이 많이 들어가 있어요. 걔네가 가군에 성대 사과를 많이 쓸수록 그것도 학생한테는 호재예요.</p></div><div class="msg f"><span class="who">가족</span><p>미디어 쪽으로 다들 몰리지는 않을까요?</p></div><div class="msg c"><span class="who">컨설턴트</span><p>그럴 것 같지는 않아요. 다들 미디어를 보고 있는 것도 아니고, 너무 걱정할 필요 없어요.</p></div><div class="msg f"><span class="who">가족</span><p>감사합니다. 아, 진짜 어렵다.</p></div></div></details>
+</section>
+
+<footer>
+  만든 방법: 로컬 whisper.cpp로 받아쓰기 → Claude가 잘못 들린 단어 정리·요약(2026-12-30).<br>
+  잘 안 들린 몇 군데는 생략했어요. 해석이 애매한 부분은 원본 녹음으로 확인하세요.<br>
+  출처: <a href="https://www.kcue.or.kr/_upload/news/2026/08/25/application_3d656b169c8465daa33716f5bfa548f1.pdf">대교협 2027 대입전형 시행계획</a> · <a href="https://biz.heraldcorp.com/article/10978375">헤럴드경제(성대 정시)</a> · <a href="https://www.ajunews.com/view/20261222103711504">아주경제(고대 정시)</a> · <a href="https://www.ajunews.com/view/20261222104034537">아주경제(서강대 정시)</a> · <a href="https://mobile.newsis.com/view/NISX20241216_0002998081">뉴시스(서강대 자유전공 다군)</a> · <a href="https://www.etnews.com/20261214000188">전자신문(한양대 정시)</a>
+</footer>
+</div>
+
+<script>
+(function(){
+  var chart=document.getElementById('chart'),tip=document.getElementById('tip'),cur=null;
+  function show(t){
+    var r=t.getBoundingClientRect(),c=chart.getBoundingClientRect();
+    tip.textContent=t.dataset.tip;tip.classList.add('on');
+    var w=tip.offsetWidth,x=Math.min(Math.max(0,r.left-c.left+r.width/2-w/2),c.width-w);
+    tip.style.left=x+'px';tip.style.top=(r.top-c.top-tip.offsetHeight-8)+'px';cur=t;
+  }
+  function hide(){tip.classList.remove('on');cur=null}
+  chart.querySelectorAll('.track').forEach(function(t){
+    t.setAttribute('tabindex','0');t.setAttribute('role','button');t.setAttribute('aria-label',t.dataset.tip);
+    t.addEventListener('mouseenter',function(){show(t)});
+    t.addEventListener('mouseleave',hide);
+    t.addEventListener('focus',function(){show(t)});
+    t.addEventListener('blur',hide);
+    t.addEventListener('click',function(e){e.stopPropagation();show(t)});
+  });
+  document.addEventListener('click',hide);
+  document.getElementById('openAll').onclick=function(){document.querySelectorAll('details.part').forEach(function(d){d.open=true})};
+  document.getElementById('closeAll').onclick=function(){document.querySelectorAll('details.part').forEach(function(d){d.open=false})};
+})();
+</script>
+</body>
+</html>
